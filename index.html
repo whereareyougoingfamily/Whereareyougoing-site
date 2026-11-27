@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Are You Going? – Street Interview Series, Columbus, Ohio</title>
+<meta name="description" content="Where Are You Going? is a street interview series from Columbus, Ohio. Every journey has a story, and every story deserves to be heard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;1,800;1,900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#102B43;--deep:#0c2236;--card:#173a57;--line:#2e4f6b;--text:#fff;--mute:#b9c6d3;--gold:#E8C98B;--gold2:#f3dba8;--ivory:#F8F5ED;
+--sans:"Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img,video,iframe{max-width:100%;display:block}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+h1,h2,h3{margin:0 0 .75rem;line-height:1.08;font-weight:900;font-style:italic;letter-spacing:-.01em}
+h1{font-size:clamp(2.8rem,8vw,5.75rem)}
+h2{font-size:clamp(1.8rem,4.2vw,2.8rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1rem;max-width:64ch}
+.serif{font-family:var(--serif);font-size:1.2rem;line-height:1.75}
+.mute{color:var(--mute)}
+.road{height:6px;margin:0;border:0;background:repeating-linear-gradient(90deg,var(--gold) 0 36px,transparent 36px 72px)}
+.ivory{background:var(--ivory);color:var(--bg)}
+.ivory a{color:#7a5a12}.ivory .mute{color:#4a5d6e}.ivory .btn{color:var(--bg)}
+.deep{background:var(--deep)}
+header{position:sticky;top:0;z-index:30;background:rgba(16,43,67,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.4rem 0}
+.brand img{height:50px;width:auto;mix-blend-mode:screen}
+nav{display:flex;gap:1.1rem;align-items:center}
+nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:.93rem;white-space:nowrap}
+nav a:hover,nav a.on{color:var(--gold)}
+nav a.btn{color:var(--bg)}
+#mb{display:none;background:none;border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;padding:.5rem .8rem;font:700 .9rem var(--sans);cursor:pointer}
+.btn{display:inline-block;background:var(--gold);color:var(--bg);font:800 1rem var(--sans);padding:.8rem 1.4rem;border:2px solid var(--gold);border-radius:4px;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--gold2);border-color:var(--gold2)}
+.btn.alt{background:transparent;color:var(--text);border-color:var(--gold)}
+.btn.alt:hover{background:var(--card)}
+.ivory .btn.alt{color:var(--bg);border-color:var(--bg)}
+.btn.sm{padding:.45rem .9rem;font-size:.85rem}
+.btn.danger{background:transparent;color:#ffb4a8;border-color:#ffb4a8}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1 span{display:block;color:var(--gold)}
+.lede{font-size:1.25rem;color:var(--ivory)}
+.actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem}
+.frame{border:3px solid var(--gold);border-radius:6px;overflow:hidden}
+.frame img,.frame video{width:100%;height:100%;object-fit:cover}
+.cap{font-size:.88rem;color:var(--mute);margin-top:.5rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.card .thumb{aspect-ratio:16/9;background:var(--deep);display:grid;place-items:center;color:var(--gold);font-weight:800}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .txt{padding:1.1rem 1.25rem 1.4rem}
+.card a.t{color:var(--text);text-decoration:none}.card a.t:hover{color:var(--gold)}
+.pill{padding:1.5rem;border-top:4px solid var(--gold);background:var(--card);border-radius:0 0 8px 8px}
+.meta{font-size:.88rem;color:var(--mute);margin-bottom:.4rem}
+.empty{border:2px dashed var(--line);border-radius:8px;padding:2rem;text-align:center;color:var(--mute)}
+.quote{border-left:5px solid var(--gold);padding-left:1.25rem;font:italic 400 clamp(1.3rem,3vw,1.8rem)/1.5 var(--serif)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.split.flip>:first-child{order:2}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.notes img{border-radius:6px;border:1px solid var(--line);aspect-ratio:9/14;object-fit:cover;width:100%}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;list-style:none;padding:0;margin:2rem 0;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--gold);padding-top:1rem}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--gold);color:var(--bg);font-weight:800;margin-bottom:.6rem}
+.post-body p{font:400 1.2rem/1.75 var(--serif);max-width:66ch}
+.player{aspect-ratio:16/9;width:100%;border:0;border-radius:8px;background:var(--deep)}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
+input,textarea,select{font:inherit;color:var(--text);background:var(--deep);border:1.5px solid #6a88a3;border-radius:4px;padding:.7rem .8rem;width:100%}
+textarea{min-height:130px;resize:vertical}
+.chk{display:flex;align-items:center;gap:.6rem;font-weight:400}.chk input{width:auto}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(1.25rem,3vw,2rem)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.tag{font-size:.75rem;font-weight:800;padding:.15rem .5rem;border-radius:99px;background:var(--gold);color:var(--bg)}
+.tag.draft{background:#4b647b;color:#fff}
+.note{padding:.8rem 1rem;border-radius:6px;background:var(--deep);border:1px solid var(--gold);font-size:.95rem}
+.tabs{display:flex;gap:.5rem;margin:1.25rem 0}
+.tabs .btn.on{background:var(--gold);color:var(--bg)}
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--mute);font-size:.95rem;background:var(--deep)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.5rem}
+footer a{color:var(--ivory);display:block;text-decoration:none;margin-bottom:.3rem}footer a:hover{color:var(--gold)}
+footer h3{font-size:1rem;color:var(--gold);font-style:normal}
+@media(max-width:900px){
+ #mb{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.5rem;gap:1rem}
+ nav.open{display:flex}
+ .hero-grid,.split,footer .wrap{grid-template-columns:1fr}
+ .split.flip>:first-child{order:0}
+ .grid3,.steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#/" aria-label="Where Are You Going? Home"><img src="img/logo.jpeg" alt="Where Are You Going? Street Interview Series"></a>
+    <button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#/" data-r="">Home</a>
+      <a href="#/idea" data-r="idea">The idea</a>
+      <a href="#/message" data-r="message">Our message</a>
+      <a href="#/interviews" data-r="interviews">Interviews</a>
+      <a href="#/stories" data-r="stories">Motivational Stories</a>
+      <a href="#/community" data-r="community">Community Posts</a>
+      <a href="#/volunteer" data-r="volunteer">Volunteer</a>
+      <a class="btn sm" href="#/join">Be on the series</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer>
+  <div class="wrap">
+    <div><h3>Where Are You Going?</h3><p>A street interview series from Columbus, Ohio. Your story matters. Your voice matters. Your journey matters.</p></div>
+    <div><h3>Explore</h3><a href="#/idea">The idea</a><a href="#/message">Our message</a><a href="#/interviews">Interviews</a><a href="#/join">Be on the series</a></div>
+    <div><h3>Get involved</h3><a href="#/volunteer">Volunteer</a><a href="tel:+16143279945">(614) 327-9945</a><a href="mailto:hello@whereareyougoing.family">hello@whereareyougoing.family</a><a href="#/admin">Staff</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="accessibility.html">Accessibility</a></div>
+  </div>
+</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const API = '/api/posts', VAPI = '/api/volunteers';
+let posts = [], vols = [], apiOk = true, adminTab = 'posts';
+const pw = () => sessionStorage.getItem('wayg_pw') || '';
+const auth = () => ({ Authorization: 'Bearer ' + pw() });
+
+async function load(admin) {
+  try {
+    const r = await fetch(API, { headers: admin && pw() ? auth() : {} });
+    if (r.status === 401) { sessionStorage.removeItem('wayg_pw'); throw new Error('auth'); }
+    if (!r.ok) throw new Error('api');
+    posts = await r.json(); apiOk = true;
+  } catch (e) { if (e.message === 'auth') throw e; posts = []; apiOk = false; }
+}
+
+const YT = /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/;
+const VID = /\.(mp4|webm|mov)(\?|$)/i;
+const fmt = d => d ? new Date(d + 'T00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
+function media(url) {
+  if (!url) return '';
+  const yt = url.match(YT);
+  if (yt) return `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="Interview video" allowfullscreen loading="lazy"></iframe>`;
+  if (VID.test(url)) return `<video class="player" controls preload="metadata" src="${esc(url)}"></video>`;
+  return `<img class="player" style="object-fit:cover" src="${esc(url)}" alt="">`;
+}
+function thumb(p) {
+  const yt = (p.media || '').match(YT);
+  if (yt) return `<img src="https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg" alt="">`;
+  if (p.media && !VID.test(p.media)) return `<img src="${esc(p.media)}" alt="">`;
+  return 'Where Are You Going?';
+}
+const card = p => `<article class="card"><div class="thumb">${thumb(p)}</div><div class="txt">
+  <div class="meta">${esc([p.name, p.location, fmt(p.date)].filter(Boolean).join(' · '))}</div>
+  <h3><a class="t" href="#/post/${esc(p.id)}">${esc(p.title)}</a></h3></div></article>`;
+const grid = list => list.length ? `<div class="grid3">${list.map(card).join('')}</div>` : `<div class="empty">New interviews are on the way. Check back soon.</div>`;
+
+/* ---------- public pages ---------- */
+function home() {
+  return `
+  <section class="hero"><div class="wrap hero-grid">
+    <div>
+      <h1>Where are <span>you going?</span></h1>
+      <p class="lede">Every journey has a story, and every story deserves to be heard. We stop people on the street in Columbus, Ohio, ask one simple question, and let them answer in their own words.</p>
+      <div class="actions"><a class="btn" href="#/interviews">Watch the interviews</a><a class="btn alt" href="#/message">Our message</a></div>
+    </div>
+    <div class="frame"><img src="img/header.jpeg" alt="Where Are You Going? street interview series" style="aspect-ratio:16/10"></div>
+  </div></section>
+  <hr class="road">
+  <section class="ivory"><div class="wrap split">
+    <div class="frame"><img src="img/journey.jpeg" alt="A visual representing the journey each person takes through life" style="aspect-ratio:1/1"></div>
+    <div>
+      <h2>One question can mean much more than where someone is physically going.</h2>
+      <p class="mute serif">It can make us think about our journey, our choices, our dreams, our challenges, our direction.</p>
+      <div class="actions"><a class="btn" href="#/idea">Read the idea</a></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="grid3">
+      <div class="pill"><h3>Watch</h3><p class="mute">Real people, one question, no script.</p><a href="#/interviews">See the interviews</a></div>
+      <div class="pill"><h3>Volunteer</h3><p class="mute">One volunteer can make a difference. Join the crew.</p><a href="#/volunteer">Sign up to help</a></div>
+      <div class="pill"><h3>Be on the series</h3><p class="mute">Stop for thirty seconds and answer one question.</p><a href="#/join">Share your story</a></div>
+    </div>
+  </div></section>
+  <section class="deep"><div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem"><h2 style="margin:0">Latest interviews</h2><a href="#/interviews">See all</a></div>
+    ${grid(posts.slice(0, 3))}
+    <div class="frame" style="margin-top:2rem"><video controls preload="metadata" poster="img/video-poster.jpeg" src="img/feature-video.mp4" style="aspect-ratio:16/9;background:#000"></video></div>
+  </div></section>
+  <section><div class="wrap split">
+    <div class="quote">Your story matters. Your voice matters. Your journey matters.</div>
+    <div class="frame"><img src="img/destination.jpeg" alt="A person standing on a rock looking out over misty mountains at sunrise"></div>
+  </div></section>`;
+}
+
+function idea() {
+  return `
+  <section><div class="wrap" style="max-width:820px">
+    <h1 style="font-size:clamp(2.4rem,6vw,4rem)">The idea is simple.</h1>
+    <p class="serif">I’m creating a series called “Where Are You Going?” It begins with one simple question. It can mean so much more than where someone is physically going.</p>
+    <p class="serif">It can make us think about our journey, our choices, our dreams, our challenges, our direction. Ultimately, our destination.</p>
+    <p class="serif">In a noisy world of chaos and uncertainty, forever rapidly changing and moving, I want to go out into the streets and meet people from different backgrounds, cultures, ages and walks of life.</p>
+    <hr class="road" style="margin:2.5rem 0">
+    <h2>Thirty seconds, in their own words</h2>
+    <p class="serif">I want to give people an opportunity to stop for 30 seconds, answer one simple question, and share their perspective in their own words.</p>
+    <p class="serif">I believe there is something powerful about listening to people without telling them what their answer should be. Their stories, experiences and perspectives may be completely different.</p>
+    <div class="frame" style="margin:2rem 0">
+      <img src="img/interview.jpeg" alt="A moment from the Where Are You Going? interview series" loading="lazy">
+    </div>
+    <p class="cap">Real people. Real stories. Real conversations.</p>
+    <div class="actions"><a class="btn" href="#/interviews">Watch the interviews</a><a class="btn alt" href="#/message">Our message</a></div>
+  </div></section>`;
+}
+
+const MSG = [
+  { h: 'Every Journey Has a Story, and Every Story Deserves to Be Heard.', img: 'journey.jpeg', alt: 'Friends walking together down a city street', p: [
+    'Every person you meet is carrying a story. Some stories are filled with joy, achievement and beautiful memories, while others are shaped by challenges, disappointments, uncertainty and silent battles that the world may never see.',
+    'At Where Are You Going, we believe that every life has meaning and every journey deserves to be respected. We believe that behind every face is a dream, behind every struggle is a lesson, and behind every difficult chapter is the possibility of a new beginning.',
+    'We are here to listen, to understand, to encourage and to remind people that their circumstances do not define their worth.',
+    'Your beginning does not determine your destination. Your past does not have to control your future. No matter where you have been, there is still a journey ahead of you, and your story is still being written.',
+    'Your story matters. Your voice matters. Your journey matters.'] },
+  { h: 'Sometimes, the Smallest Act of Kindness Makes the Biggest Difference.', img: 'interview.jpeg', alt: 'A moment from the interview series, celebrating the importance of listening and human connection', p: [
+    'The world does not always need extraordinary heroes. Sometimes, it simply needs ordinary people who are willing to care.',
+    'A warm meal can restore someone’s hope. A helping hand can lift someone through a difficult day. A kind word can give someone the courage to keep going. A simple opportunity can change the direction of an entire life.',
+    'We believe kindness should never be underestimated. The smallest contribution, when given with a sincere heart, can create a ripple of positive change that reaches further than we may ever know.',
+    'Where Are You Going exists to encourage a culture where people look beyond themselves, recognize the needs of others and discover the beautiful power of giving.',
+    'You do not have to be wealthy to make a difference. You do not have to have everything figured out before helping someone else. You only need a willingness to care.',
+    'Because when we lift one another, we create a stronger community for everyone.'] },
+  { h: 'Where You Are Today Is Not Where You Must Remain Tomorrow.', img: 'destination.jpeg', alt: 'A person standing on a rocky summit above misty mountains at sunrise', p: [
+    'Life does not always move according to our plans. Sometimes opportunities disappear, dreams are delayed, unexpected challenges arise, and the road ahead becomes difficult to understand.',
+    'There may be moments when you question your abilities, wonder whether things will ever change, or feel as though everyone else is moving forward while you are standing still.',
+    'But please remember this: your present circumstances are only one chapter of your life, not the entire story.',
+    'You are allowed to start again. You are allowed to change direction. You are allowed to learn from your mistakes, rebuild your confidence and pursue a different future.',
+    'Progress does not always happen overnight. Sometimes it begins with one decision, one conversation, one opportunity or one person who believes in you when you struggle to believe in yourself.',
+    'Never allow a difficult season to convince you that your life has no purpose.',
+    'Keep moving. Keep believing. Keep becoming. Your journey is not over.'] },
+  { h: 'A Better World Begins When We Decide to Care About One Another.', img: 'community.jpeg', alt: 'Neighbors of all ages smiling while sorting food together outdoors', p: [
+    'Imagine a community where nobody feels invisible, where people are willing to listen without judgment, where opportunities are shared, and where asking for help is not something to be ashamed of.',
+    'Imagine a place where individuals from different backgrounds come together, not because they have everything in common, but because they recognize their shared humanity.',
+    'This is the kind of community we want to encourage.',
+    'We understand that no single person or organization can solve every challenge. But we also believe that meaningful change becomes possible when people work together with compassion, honesty and commitment.',
+    'One volunteer can make a difference. One shared story can inspire thousands. One generous contribution can provide relief. One opportunity can open a door that someone has been waiting for.',
+    'Our mission is bigger than a website. It is about creating connections, encouraging hope and reminding people that they do not have to walk through life alone.',
+    'Together, we can turn compassion into action and hope into something people can experience.'] }
+];
+function message() {
+  const blocks = MSG.map((m, i) => `<section class="${i % 2 ? 'ivory' : ''}"><div class="wrap split ${i % 2 ? 'flip' : ''}">
+    <div><h2>${esc(m.h)}</h2>${m.p.map(t => `<p class="serif">${esc(t)}</p>`).join('')}</div>
+    <div class="frame"><img src="img/${m.img}" alt="${esc(m.alt)}" loading="lazy"></div></div></section>`).join('');
+  return `${blocks}
+  <section class="deep"><div class="wrap" style="max-width:860px">
+    <div class="frame" style="margin-bottom:2rem"><img src="img/closing.jpeg" alt="A visual reminder of the journey and the road ahead" style="aspect-ratio:16/8" loading="lazy"></div>
+    <h2>So, where are you going? What are you becoming? What difference will you make?</h2>
+    <p class="serif">This is more than a question. It is an invitation to pause, reflect and think about the direction of your life.</p>
+    <p class="serif">Where are you going with your dreams? Where are you going with your talents? Where are you going with the opportunities you have been given? And along the way, who will you encourage, inspire or help?</p>
+    <p class="serif">Life is not simply about reaching a destination. It is also about the people we meet, the lessons we learn, the kindness we share and the difference we make while travelling.</p>
+    <p class="serif">Perhaps you are searching for a new beginning. Perhaps you are looking for someone who will listen. Perhaps you have a story that could inspire another person. Or perhaps you are in a position to help someone who needs a little support.</p>
+    <p class="serif">Whatever your circumstances, there is a place for you in a community built around understanding, encouragement and hope. Take a moment to think about your journey. Think about where you have been, where you are today and where you would like to go.</p>
+    <p class="serif">And remember, you do not have to have all the answers right now. Sometimes the most important step is simply deciding to move forward.</p>
+    <div class="quote" style="margin:1.5rem 0">Where are you going? Your journey matters. Let’s make the journey meaningful, together.</div>
+    <div class="actions"><a class="btn" href="#/join">Be on the series</a><a class="btn alt" href="#/volunteer">Volunteer</a></div>
+  </div></section>`;
+}
+
+function motivationalStories() {
+  const stories = [
+    { title: "Don't Give Up on the Person You're Becoming", img: "dont-give-up-poster.jpeg" },
+    { title: "Your Beginning Does Not Define Your Ending", img: "your-beginning.jpeg" },
+    { title: "Even After the Storm, You Can Rise Again", img: "after-the-storm.jpeg" },
+    { title: "Be the Reason Someone Believes Again", img: "be-the-reason.jpeg" },
+    { title: "Stop Measuring Your Life by Someone Else's Journey", img: "your-own-journey.jpeg" },
+    { title: "Together, We Can Make Tomorrow Better", img: "together-tomorrow.jpeg" }
+  ];
+
+  return `<section class="ivory">
+    <div class="wrap">
+      <h1 style="font-size:clamp(2.4rem,6vw,4rem)">Motivational Stories</h1>
+      <p class="serif">Words of hope, encouragement and inspiration for every journey. Take a moment, find a message that speaks to you, and remember that your story matters.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.5rem;margin-top:2rem">
+        ${stories.map(s => `<article class="card">
+          <a href="img/${s.img}" target="_blank" rel="noopener" aria-label="Open ${s.title}">
+            <img src="img/${s.img}" alt="${s.title}" loading="lazy" style="display:block;width:100%;height:auto">
+          </a>
+          <div class="txt"><h3>${s.title}</h3></div>
+        </article>`).join('')}
+      </div>
+      <p class="cap" style="margin-top:2rem">Every journey has a story. Every person deserves hope.</p>
+    </div>
+  </section>`;
+}
+
+function communityPosts() {
+  const items = [
+    {
+      title: "The Unchanging Flow",
+      img: "the-unchanging-flow.jpeg",
+      alt: "The Unchanging Flow community post"
+    },
+    {
+      title: "New Post",
+      img: "new-post-flyer.jpeg",
+      alt: "Where Are You Going? new post flyer"
+    }
+  ];
+
+  return `<section><div class="wrap">
+    <h1 style="font-size:clamp(2.4rem,6vw,4rem)">Community Posts</h1>
+    <p class="serif">Messages and reflections from the Where Are You Going? community.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.5rem;margin-top:2rem">
+      ${items.map(item => `<article class="card">
+        <a href="img/${item.img}" target="_blank" rel="noopener" aria-label="Open ${item.title}">
+          <img src="img/${item.img}" alt="${item.alt}" loading="lazy" style="display:block;width:100%;height:auto">
+        </a>
+        <div class="txt"><h3>${item.title}</h3></div>
+      </article>`).join('')}
+    </div>
+  </div></section>`;
+}
+
+function interviews() {
+  return `<section><div class="wrap"><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Interviews</h1>
+    <p class="mute">Real people, one question, no script.</p><div style="margin-top:2rem">${grid(posts)}</div></div></section>`;
+}
+
+function post(id) {
+  const p = posts.find(x => x.id === id);
+  if (!p) return `<section><div class="wrap"><h1 style="font-size:2.5rem">Interview not found</h1><a class="btn" href="#/interviews">All interviews</a></div></section>`;
+  const body = String(p.body || '').split(/\n+/).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('');
+  return `<section><div class="wrap" style="max-width:860px"><a href="#/interviews">All interviews</a>
+    <h1 style="font-size:clamp(2.2rem,6vw,3.6rem);margin-top:1rem">${esc(p.title)}</h1>
+    <p class="mute">${esc([p.name, p.location, fmt(p.date)].filter(Boolean).join(' · '))}</p>${media(p.media)}
+    <div class="post-body" style="margin-top:1.5rem">${body}</div>
+    <hr class="road" style="margin:2.5rem 0"><h3>So, where are you going?</h3><a class="btn" href="#/join">Be on the series</a></div></section>`;
+}
+
+function join() {
+  return `<section><div class="wrap" style="max-width:860px">
+    <h1 style="font-size:clamp(2.4rem,6vw,4rem)">Be on the series</h1>
+    <p class="serif">Stop for thirty seconds. Answer one question. Say it your way.</p>
+    <ol class="steps">
+      <li><h3>We ask</h3><p class="mute">Where are you going? That’s the whole question.</p></li>
+      <li><h3>You answer</h3><p class="mute">Your journey, your dream, your day. We don’t tell you what it should be.</p></li>
+      <li><h3>You decide</h3><p class="mute">We film with your permission, and you can say no.</p></li>
+    </ol>
+    <div class="panel"><h3>Want to be interviewed, or know someone who should be?</h3>
+      <p class="mute">Call or text the story line, or email your name and the best way to reach you.</p>
+      <div class="actions" style="margin-top:0"><a class="btn" href="tel:+16143279945">(614) 327-9945</a>
+      <a class="btn alt" href="mailto:hello@whereareyougoing.family?subject=I%20want%20to%20be%20on%20Where%20Are%20You%20Going%3F">Email us</a></div></div></div></section>`;
+}
+
+function volunteer() {
+  return `<section><div class="wrap split" style="align-items:start">
+    <div><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Volunteer</h1>
+      <p class="serif">One volunteer can make a difference. Help us meet people on the street, film and edit their stories, and connect with the community around the series.</p>
+      <div class="frame"><img src="img/community.jpeg" alt="A message about community, compassion and working together" loading="lazy"></div></div>
+    <div class="panel"><h3>Sign up to help</h3>
+      <form id="vform">
+        <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+        <div class="split" style="gap:1rem"><label>Email<input type="email" name="email" maxlength="120" autocomplete="email"></label>
+        <label>Phone<input type="tel" name="phone" maxlength="30" autocomplete="tel"></label></div>
+        <label>How would you like to help?<select name="role"><option>Street interviews</option><option>Filming and editing</option><option>Community outreach</option><option>Something else</option></select></label>
+        <label>When are you available?<select name="availability"><option>Weekends</option><option>Weekday mornings</option><option>Weekday evenings</option><option>Flexible</option></select></label>
+        <label>Anything else we should know?<textarea name="message" maxlength="1500"></textarea></label>
+        <button class="btn" type="submit">Send my sign-up</button>
+        <p class="cap" style="margin:0">Add an email or a phone number so we can reach you.</p>
+        <div id="vmsg" class="note" hidden></div>
+      </form></div></div></section>`;
+}
+function bindVolunteer() {
+  $('#vform').onsubmit = async ev => {
+    ev.preventDefault();
+    const f = Object.fromEntries(new FormData(ev.target)), m = $('#vmsg');
+    m.hidden = false;
+    if (!f.email && !f.phone) { m.textContent = 'Please add an email or a phone number.'; return; }
+    try {
+      const r = await fetch(VAPI, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(f) });
+      if (!r.ok) throw 0;
+      ev.target.reset(); m.textContent = 'Thank you. We received your sign-up and will reach out soon.';
+    } catch { m.textContent = 'Something went wrong. Please email hello@whereareyougoing.family or call (614) 327-9945.'; }
+  };
+}
+
+/* ---------- admin ---------- */
+function adminLogin(msg) {
+  return `<section><div class="wrap" style="max-width:480px"><div class="panel"><h2>Staff sign-in</h2>${msg ? `<p class="note">${esc(msg)}</p>` : ''}
+    <form id="login"><label>Password<input type="password" id="pw" required autocomplete="current-password"></label><button class="btn" type="submit">Sign in</button></form></div></div></section>`;
+}
+const tabs = () => `<div class="tabs"><button class="btn sm ${adminTab === 'posts' ? '' : 'alt'}" data-tab="posts">Interviews (${posts.length})</button>
+  <button class="btn sm ${adminTab === 'vols' ? '' : 'alt'}" data-tab="vols">Volunteers (${vols.length})</button></div>`;
+function postsView(edit) {
+  const e = edit || { date: new Date().toISOString().slice(0, 10), published: true };
+  return `<div class="panel" style="margin:0 0 1.5rem"><h3>${edit ? 'Edit post' : 'Add a new post'}</h3>
+    <form id="postform"><input type="hidden" name="id" value="${esc(e.id || '')}">
+      <label>Title<input name="title" required maxlength="160" value="${esc(e.title)}" placeholder="What did they say? Or the episode name"></label>
+      <div class="split" style="gap:1rem"><label>Person’s name<input name="name" maxlength="80" value="${esc(e.name)}" placeholder="First name is fine"></label>
+      <label>Location<input name="location" maxlength="80" value="${esc(e.location)}" placeholder="Short North, Columbus"></label></div>
+      <div class="split" style="gap:1rem"><label>Date<input type="date" name="date" value="${esc(e.date)}"></label>
+      <label>Video or photo link<input name="media" maxlength="500" value="${esc(e.media)}" placeholder="YouTube link, .mp4 link, or image link"></label></div>
+      <label>Write-up<textarea name="body" maxlength="8000" placeholder="What they said, the story, a transcript. A blank line starts a new paragraph.">${esc(e.body)}</textarea></label>
+      <label class="chk"><input type="checkbox" name="published" ${e.published ? 'checked' : ''}> Publish now (uncheck to save as a draft)</label>
+      <div class="actions" style="margin:0"><button class="btn" type="submit">${edit ? 'Save changes' : 'Add post'}</button>${edit ? '<button class="btn alt" type="button" id="cancel">Cancel</button>' : ''}</div>
+    </form></div>
+    ${posts.length ? posts.map(p => `<div class="row"><div><span class="tag ${p.published ? '' : 'draft'}">${p.published ? 'Live' : 'Draft'}</span>
+      <strong style="margin-left:.5rem">${esc(p.title)}</strong><div class="meta">${esc([p.name, fmt(p.date)].filter(Boolean).join(' · '))}</div></div>
+      <div class="actions" style="margin:0"><a class="btn alt sm" href="#/post/${esc(p.id)}">View</a><button class="btn alt sm" data-edit="${esc(p.id)}">Edit</button><button class="btn danger sm" data-del="${esc(p.id)}">Delete</button></div></div>`).join('')
+      : '<div class="empty">No posts yet. Add the first one above.</div>'}`;
+}
+const volsView = () => vols.length ? vols.map(v => `<div class="row"><div><strong>${esc(v.name)}</strong> <span class="meta">· ${esc(fmt(v.date))}</span>
+  <div class="meta">${esc([v.email, v.phone].filter(Boolean).join(' · '))}</div><div class="meta">${esc(v.role)} · ${esc(v.availability)}</div>${v.message ? `<p class="mute" style="margin:.3rem 0 0">${esc(v.message)}</p>` : ''}</div>
+  <button class="btn danger sm" data-vdel="${esc(v.id)}">Remove</button></div>`).join('') : '<div class="empty">No volunteer sign-ups yet.</div>';
+
+async function admin(editId) {
+  const app = $('#app');
+  if (!pw()) { app.innerHTML = adminLogin(); bindLogin(); return; }
+  try { await load(true); } catch { app.innerHTML = adminLogin('That password was not accepted.'); bindLogin(); return; }
+  if (!apiOk) { app.innerHTML = `<section><div class="wrap"><p class="note">The posts service isn’t connected. Deploy to Cloudflare Pages with the KV binding and password set, then reload.</p></div></section>`; return; }
+  try { const r = await fetch(VAPI, { headers: auth() }); vols = r.ok ? await r.json() : []; } catch { vols = []; }
+  app.innerHTML = `<section><div class="wrap" style="max-width:900px">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap"><h1 style="font-size:2.4rem;margin:0">Dashboard</h1><button class="btn alt sm" id="out">Sign out</button></div>
+    ${tabs()}${adminTab === 'posts' ? postsView(posts.find(p => p.id === editId)) : volsView()}</div></section>`;
+  $('#out').onclick = () => { sessionStorage.removeItem('wayg_pw'); admin(); };
+  app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { adminTab = b.dataset.tab; admin(); });
+  const c = $('#cancel'); if (c) c.onclick = () => admin();
+  const pf = $('#postform');
+  if (pf) pf.onsubmit = async ev => {
+    ev.preventDefault();
+    const f = Object.fromEntries(new FormData(ev.target)); f.published = ev.target.published.checked;
+    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', ...auth() }, body: JSON.stringify(f) });
+    if (!r.ok) { alert('Could not save: ' + ((await r.json()).error || r.status)); return; }
+    admin();
+  };
+  app.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => { admin(b.dataset.edit); scrollTo(0, 0); });
+  app.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+    if (!confirm('Delete this post? This cannot be undone.')) return;
+    await fetch(API + '?id=' + encodeURIComponent(b.dataset.del), { method: 'DELETE', headers: auth() }); admin();
+  });
+  app.querySelectorAll('[data-vdel]').forEach(b => b.onclick = async () => {
+    if (!confirm('Remove this sign-up?')) return;
+    await fetch(VAPI + '?id=' + encodeURIComponent(b.dataset.vdel), { method: 'DELETE', headers: auth() }); admin();
+  });
+}
+function bindLogin() { $('#login').onsubmit = ev => { ev.preventDefault(); sessionStorage.setItem('wayg_pw', $('#pw').value); admin(); }; }
+
+/* ---------- router ---------- */
+const mb = $('#mb'), nav = $('#nav');
+mb.onclick = () => { const o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
+async function route() {
+  const h = (location.hash || '#/').slice(2).split('/');
+  const app = $('#app');
+  nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false');
+  document.querySelectorAll('nav a[data-r]').forEach(a => a.classList.toggle('on', a.dataset.r === h[0]));
+  if (h[0] === 'admin') { await admin(); return; }
+  if (['', 'interviews', 'post'].includes(h[0])) await load(false);
+  const pages = { idea, message, interviews, stories: motivationalStories, community: communityPosts, join, volunteer };
+  app.innerHTML = h[0] === 'post' ? post(h[1]) : (pages[h[0]] || home)();
+  if (h[0] === 'volunteer') bindVolunteer();
+  const cur = h[0] === 'post' && posts.find(p => p.id === h[1]);
+  document.title = cur ? cur.title + ' – Where Are You Going?' : 'Where Are You Going? – Street Interview Series, Columbus, Ohio';
+  scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
