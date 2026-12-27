@@ -403,7 +403,12 @@ function postsView(edit) {
       <div class="split" style="gap:1rem"><label>Person’s name<input name="name" maxlength="80" value="${esc(e.name)}" placeholder="First name is fine"></label>
       <label>Location<input name="location" maxlength="80" value="${esc(e.location)}" placeholder="Short North, Columbus"></label></div>
       <div class="split" style="gap:1rem"><label>Date<input type="date" name="date" value="${esc(e.date)}"></label>
-      <label>Video or photo link<input name="media" maxlength="500" value="${esc(e.media)}" placeholder="YouTube link, .mp4 link, or image link"></label></div>
+     <label>Video or photo link
+  <input name="media" maxlength="500" value="${esc(e.media)}" placeholder="YouTube link, video link, or image link">
+  <span class="cap">Or choose a photo from your phone (JPG, PNG, WEBP or GIF; maximum 8 MB).</span>
+  <input type="file" id="postphoto" accept="image/jpeg,image/png,image/webp,image/gif">
+</label>
+</div>
       <label>Write-up<textarea name="body" maxlength="8000" placeholder="What they said, the story, a transcript. A blank line starts a new paragraph.">${esc(e.body)}</textarea></label>
       <label class="chk"><input type="checkbox" name="published" ${e.published ? 'checked' : ''}> Publish now (uncheck to save as a draft)</label>
       <div class="actions" style="margin:0"><button class="btn" type="submit">${edit ? 'Save changes' : 'Add post'}</button>${edit ? '<button class="btn alt" type="button" id="cancel">Cancel</button>' : ''}</div>
@@ -430,13 +435,62 @@ async function admin(editId) {
   app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { adminTab = b.dataset.tab; admin(); });
   const c = $('#cancel'); if (c) c.onclick = () => admin();
   const pf = $('#postform');
-  if (pf) pf.onsubmit = async ev => {
-    ev.preventDefault();
-    const f = Object.fromEntries(new FormData(ev.target)); f.published = ev.target.published.checked;
-    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', ...auth() }, body: JSON.stringify(f) });
-    if (!r.ok) { alert('Could not save: ' + ((await r.json()).error || r.status)); return; }
+if (pf) pf.onsubmit = async ev => {
+  ev.preventDefault();
+
+  const form = ev.target;
+  const photo = form.querySelector('#postphoto');
+  const saveButton = form.querySelector('button[type="submit"]');
+  const f = Object.fromEntries(new FormData(form));
+  f.published = form.published.checked;
+
+  try {
+    if (photo && photo.files.length) {
+      saveButton.disabled = true;
+      saveButton.textContent = 'Uploading photo...';
+
+      const uploadData = new FormData();
+      uploadData.append('file', photo.files[0]);
+
+      const uploadResponse = await fetch('/api/upload', {
+        method: 'POST',
+        headers: auth(),
+        body: uploadData
+      });
+
+      const uploadResult = await uploadResponse.json();
+
+      if (!uploadResponse.ok) {
+        throw new Error(uploadResult.error || 'Photo upload failed');
+      }
+
+      f.media = uploadResult.url;
+    }
+
+    saveButton.disabled = true;
+    saveButton.textContent = 'Saving post...';
+
+    const r = await fetch(API, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        ...auth()
+      },
+      body: JSON.stringify(f)
+    });
+
+    if (!r.ok) {
+      const result = await r.json();
+      throw new Error(result.error || 'Could not save post');
+    }
+
     admin();
-  };
+  } catch (error) {
+    alert(error.message);
+    saveButton.disabled = false;
+    saveButton.textContent = 'Save changes';
+  }
+};
   app.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => { admin(b.dataset.edit); scrollTo(0, 0); });
   app.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
     if (!confirm('Delete this post? This cannot be undone.')) return;
